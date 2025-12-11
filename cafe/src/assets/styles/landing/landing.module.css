@@ -1,0 +1,68 @@
+.container {
+    background-color: #FDF6EC;
+    width: 100%; 
+    height: 100%;
+    margin: 0;
+  }
+  
+  .wrapper {
+    width: 100%;
+    padding-top: 0px;
+    float: left;
+  }
+  
+  .logoFon {
+    width: 60%;
+    height: 100%;
+    float: right;
+  }
+  
+  .logoFon img {
+    width: 70%;
+    height: 85%;
+    padding: 7% 10% 0% 10%;
+    object-fit: cover;
+    object-position: 50% 50%;
+  }
+  
+  /* Burger menu styles */
+  .burgerToggle {
+    display: none;
+  }
+  
+  .burgerIcon {
+    display: none;
+    font-size: 30px;
+    padding: 20px;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 768px) {
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 20px;
+    }
+  
+    .logoFon {
+      order: 2;
+      width: 100%;
+      height: auto;
+      float: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .logoFon img {
+      width: 90%;
+      height: auto;
+      padding: 20px;
+    }
+  
+    .burgerIcon {
+      display: block;
+      text-align: right;
+    }
+  }

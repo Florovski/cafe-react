@@ -1,0 +1,21 @@
+.footer {
+    padding: 20px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Courier;
+    font-weight: bold;
+  }
+  
+  .leftText {
+    text-align: left;
+  }
+  
+  .rightText {
+    text-align: right;
+  }
+  
+  .rightText p {
+    margin: 0;
+  }

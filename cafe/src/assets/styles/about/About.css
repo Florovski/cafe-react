@@ -1,0 +1,130 @@
+.wrapper {
+  width: 100%;
+}
+
+.Logo {
+  width: 100%;
+  text-align: center;
+  font-size: 24px;
+  margin-top: 50px;
+}
+
+.LLogo {
+  width: 100%;
+  font-style: italic;
+  text-align: center;
+  font-size: 34px;
+  margin-bottom: 3%;
+}
+
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 40px;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: center;
+}
+
+.card.even {
+  flex-direction: row-reverse;
+}
+
+.img-card {
+  width: 20%;
+  min-width: 300px;
+}
+
+.text-card {
+  width: 50%;
+  min-width: 300px;
+  font-family: Courier;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.text-card p {
+  text-indent: 2em;
+  margin: 0;
+}
+
+.img-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 40px;
+}
+
+/* Адаптивность для планшетов и мобильных устройств */
+@media (max-width: 1024px) {
+  .img-card {
+    width: 30%;
+    min-width: 200px;
+  }
+
+  .text-card {
+    width: 60%;
+    min-width: 200px;
+  }
+
+  .img-card img {
+    max-width: 250px;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .img-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .img-card img {
+    width: 70%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .text-card {
+    width: 90%;
+    margin: 0 auto;
+    text-align: justify;
+  }
+}
+
+@media (max-width: 480px) {
+  .Logo {
+    font-size: 18px;
+  }
+
+  .LLogo {
+    font-size: 24px;
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+
+  .text-card p {
+    text-indent: 1em;
+  }
+
+  .text-card {
+    font-size: 14px;
+  }
+
+  .img-card img {
+    width: 50%;
+    height: auto;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,240 @@
+body {
+  width: auto;
+  height: 100vh;
+  align-items: center;
+  margin: 0;
+  justify-content: center;
+  background-color: #FDF6EC;
+  background-image: url(fon.png);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.content {
+  width: 30%;
+  padding: 2.5rem;
+  margin: auto;
+  text-align: center;
+  border-radius: 50px 50px 250px 250px;
+  background-color: rgb(151, 160, 139);
+}
+
+header.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+  flex-wrap: nowrap;
+  font-family: Courier;
+  font-weight: bold;
+}
+
+header.header a,
+header.header span {
+  text-decoration: none;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Center content */
+  align-items: center;
+  padding: 10px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: center; /* Space items evenly */
+  align-items: center;
+  width: 100%; /* Take full width */
+  max-width: 1200px; /* Maximum width for the header */
+}
+
+.header-conteiner {
+  margin: 0 15px;
+}
+
+.header-conteiner1 {
+  margin: 0 15px;
+}
+
+.header-conteiner a {
+  font-size: 16px;
+  text-decoration: none;
+  vertical-align: middle;
+  color: rgb(0, 0, 0);
+  font-family: Courier;
+  font-weight: bold;
+}
+
+
+.burger-icon {
+  display: none;
+  font-size: 30px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.burger-toggle {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 18px;
+  font-family: Courier;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.burger-toggle:checked + .burger-icon + .mobile-menu {
+  display: flex;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.form-row label {
+  flex: 1;
+  text-align: left;
+  font-weight: normal;
+  color: #000;
+}
+
+.form-row input {
+  flex: 1;
+  max-width: 60%;
+  text-align: left;
+}
+
+.rounded-input {
+  border: 1px solid #FDF6EC;
+  border-radius: 40px;
+  background-color: #FDF6EC;
+  padding: 10px 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  margin-top: 30px;
+  margin-bottom: 3px;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #FDF6EC;
+  font-size: 16px;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e8dcc4;
+}
+.btn-link {
+  display: inline-block;
+  border-radius: 40px;
+  margin-top: 10px;
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #FDF6EC;
+  font-size: 16px;
+  padding: 8px 20px;
+  text-decoration: none;
+  color: #000;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-link:hover {
+  background-color: #e8dcc4;
+}
+hr {
+  margin: 20px auto;
+}
+
+.footer {
+  padding: 20px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Courier;
+  font-weight: bold;
+}
+
+.footer .left-text {
+  text-align: left;
+}
+
+.footer .right-text {
+  text-align: right;
+}
+
+.footer .right-text p {
+  margin: 0;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 2px;
+  text-align: left;
+}
+
+
+@media (max-width: 768px) {
+  .content {
+      width: 80%;
+      padding: 1rem;
+      margin: auto;
+      text-align: center;
+      border-radius: 0 0 190px 190px;
+      background-color: rgb(151, 160, 139);
+    }
+    header.header {
+      display: none; /* Прячем обычное меню */
+  }
+
+  .burger-icon {
+      display: block; /* Показываем иконку */
+      text-align: right;
+  }
+.footer {
+  flex-direction: column;
+  text-align: center;
+  gap: 10px;
+}
+
+h1 {
+  font-size: 24px;
+}
+}

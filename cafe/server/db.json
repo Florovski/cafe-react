@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "id": "ed29",
+      "name": "кофэ",
+      "description": "капучино",
+      "price": 100,
+      "category": "coffee",
+      "image": "https://avatars.mds.yandex.net/i?id=7719369bd76b7809b591bba772f0eb698f40e4ac-5512741-images-thumbs&n=13"
+    }
+  ],
+  "orders": []
+}

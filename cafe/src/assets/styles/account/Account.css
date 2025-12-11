@@ -1,0 +1,97 @@
+.profile-section {
+    margin: 20px auto; /* Center the profile section */
+    width: 70%; /* Adjust width as needed */
+    background-color: #ddd;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    font-family: Courier;
+  }
+  
+  .photo-area {
+    flex-basis: 30%;
+    text-align: center;
+  }
+  
+  .photo-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #eee;
+    margin: 0 auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .photo-area button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none; /* убираем рамку */
+    border-radius: 40px; /* скругление */
+    background-color: #929E89; /* мягкий цвет кнопки, можно поменять */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: Courier;
+    transition: background-color 0.3s ease;
+  }
+  
+  .photo-area button:hover {
+    background-color: #929E89; /* немного темнее при наведении */
+    font-family: Courier;
+  }
+  
+  .form-area {
+    flex-basis: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  
+  .form-area input {
+    width: 90%;
+    padding: 8px 12px;
+    margin-top: 5px;
+    border-radius: 40px;
+    border: none; /* Убираем рамку */
+    outline: none; /* Убираем рамку при фокусе */
+    background-color: #f0f0f0; /* Мягкий фон */
+    font-size: 14px;
+  }
+  
+  .history-section {
+    background-color: #ddd;
+    margin: 20px auto; /* Center the history section */
+    width: 70%; /* Adjust width as needed */
+    padding: 20px;
+    text-align: center; /* Center the text inside */
+  }
+  
+  h1 {
+    text-align: center;
+    font-family: Courier;
+  }
+  p,h2{
+    font-family: Courier;
+  }
+  
+  @media (max-width: 768px) {
+    .profile-section {
+      flex-direction: column; /* Расположить блоки вертикально */
+      margin: 20px auto;
+    }
+  
+    .form-area {
+      grid-template-columns: 1fr; /* Одна колонка */
+    }
+  
+    .form-area input {
+      margin: 20px auto;
+    }
+  
+    h1 {
+      font-size: 24px;
+    }
+  }
+  
